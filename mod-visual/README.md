@@ -43,6 +43,7 @@ plugins en partidas online.
 
 ## Probado
 
-2026-12-23, DCGO 1.20.9 (Unity 2021.3.45f2) con BepInEx 6.0.0-be.794 y Wine 9.0,
-sin conexión a internet: el plugin carga y se puede empezar una partida contra
-el bot. Falta probarlo con Proton.
+2026-12-23, DCGO 1.20.9 (Unity 2021.3.45f2) con BepInEx 6.0.0-be.794 y Wine 9.0:
+el plugin carga, su interruptor funciona y se puede empezar una partida contra
+el bot. Las bibliotecas de Unity se pusieron a mano en `BepInEx/unity-libs`, así
+que la descarga automática del paso 6 no se probó. Falta probarlo con Proton.
