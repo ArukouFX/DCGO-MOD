@@ -1,0 +1,3 @@
+# Archivos pequeños: van en git normal, sin LFS.
+*.png -filter -diff -merge -text
+*.ttf -filter -diff -merge -text
