@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>DcgoVisualMod</AssemblyName>
+    <RootNamespace>DcgoVisualMod</RootNamespace>
+    <Version>0.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <!-- Cpp2IL no está en estos feeds con la versión exacta; no se usa al compilar. -->
+    <NoWarn>$(NoWarn);NU1603</NoWarn>
+    <Nullable>enable</Nullable>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.794" IncludeAssets="compile" />
+  </ItemGroup>
+</Project>
