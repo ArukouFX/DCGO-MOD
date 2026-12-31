@@ -1,0 +1,2 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage();
+for(const f of fs.readdirSync('svg')){const s=fs.readFileSync('svg/'+f,'utf8'),[,w,h]=s.match(/width="(\d+)" height="(\d+)"/);await p.setViewportSize({width:+w,height:+h});await p.setContent('<body style="margin:0;background:transparent">'+s);await p.screenshot({path:'out/'+f.replace('svg','png'),omitBackground:true})}await b.close()})()
